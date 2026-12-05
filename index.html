@@ -3,43 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KashurStb</title>
+<title>Sign in · KashurStb</title>
 <link rel="stylesheet" href="style.css">
-<script defer src="shaka-player.js"></script>
-<script defer src="app.js"></script>
+<style>
+body{min-height:100vh;display:grid;place-items:center}
+main{width:min(100%,410px);padding:24px}
+form{display:grid;gap:16px;padding:24px;border:1px solid var(--border);border-radius:12px;background:var(--panel)}
+form label{display:grid;gap:6px}
+#status:empty{display:none}
+</style>
 </head>
 <body>
 <main>
-<header>
-<div class="brand"><h1>KashurStb</h1><p id="summary"></p></div>
-</header>
-<section id="player-panel" hidden>
-<div class="player-head"><h2 id="playing"></h2><button id="close-player">Close player</button></div>
-<video id="video" controls playsinline></video>
-<p id="playback-status" role="status"></p>
-</section>
-<section class="browse" aria-label="Browse and download channels">
-<div class="controls">
-<label>Choose a playlist<select id="playlist"><option value="">All playlists</option></select></label>
-<label>Search channels<input id="search" type="search" placeholder="Enter a channel name or category" disabled></label>
-</div>
-<div class="results-bar">
-<p id="results" role="status">Loading channels…</p>
-<div class="actions">
-<button id="download-m3u" class="primary" disabled>Download M3U</button>
-<button id="download-m3u-no-mpd" disabled>Download M3U (No MPD)</button>
-<button id="copy-m3u-no-mpd" disabled>Copy M3U URL (No MPD)</button>
-<button id="download-json" disabled>Download JSON</button>
-</div>
-</div>
-<p id="copy-status" role="status"></p>
-<input id="copy-url" aria-label="Playlist URL" readonly hidden>
-</section>
-<div id="channels" class="channels"></div>
-<nav id="pagination" aria-label="Channel pages" hidden>
-<button id="previous">Previous</button><span id="page-number"></span><button id="next">Next</button>
-</nav>
-<footer><span id="snapshot">Playlist snapshot · 5 December 2026</span><div id="web-links"></div></footer>
+<form id="login">
+<h1>KashurStb</h1>
+<label>Username<input name="username" autocomplete="username" autocapitalize="none" required></label>
+<label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+<button class="primary" type="submit">Sign in</button>
+<p id="status" role="status"></p>
+<noscript>Enable JavaScript to sign in.</noscript>
+</form>
 </main>
+<script>
+const form = document.getElementById('login');
+const status = document.getElementById('status');
+const submit = form.querySelector('button');
+const decode = value => Uint8Array.from(atob(value), character => character.charCodeAt(0));
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (!globalThis.crypto?.subtle) {
+    status.textContent = 'Open this page over HTTPS to sign in.';
+    return;
+  }
+  if (submit.disabled) return;
+  submit.disabled = true;
+  status.textContent = 'Signing in…';
+  let page;
+  try {
+    const credentials = new FormData(form);
+    const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(
+      credentials.get('username') + '\0' + credentials.get('password')
+    ), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({
+      name: 'PBKDF2', salt: decode('bn46xQME187FS5IKVZn+aA=='), iterations: 600000, hash: 'SHA-256'
+    }, material, {name: 'AES-GCM', length: 256}, false, ['decrypt']);
+    page = await crypto.subtle.decrypt({
+      name: 'AES-GCM', iv: decode('uBqwjqH/2FQzntgI')
+    }, key, decode('C5FrJOuUkEOH5Pxge685QEfe1rDQtFDJrkoeNBJS5BHm2f7+Nv7OAn4rN9Qkm7ULYQQZHq1IFrGyBIqs1yVif0I/SYCQgT1fGzoLipLmgK1ubjIMXO1+oQj21ctedxMWTmSHqXB4WbYCiHd02v3b+3UWQmuJDNKviIKrPQUQC5ubr8RL8IpRWZgXBIBz5rs8XyzXuyengDfWuOniYzg4UreyEBYHkG8HwNrYToeOriVHwdwiQ5GOc2HFEFjY5q3pKIT2CRFJVGB+y+6JrCdLBgy20GodpZJ9DAzK1YzKRejVenm3XrvqilSefQXOAKRXnD6tbb/cYtMhde5diP0SgQ4vy8sW5bTm3mENDEA7tEt689DuO62ADuLVUJLROZAKoShAOdj2fq3Bk1Hy//CnnAyUN0QXFIZ4l3MbbRoMlu9YfnJI7c5pk4qOqiOXAv8BCUEgAIFSEKEsh5qaG2aR+X96lB/0pqZzwKwiyA/CHxSUMwPsWdGGI8Bqtp6dPXtloC3QRJ+NQGlktdt3YVsKUe0igtrkdiT4oG6Q+YbwO96kKN5dWspHk8Y1y8quD9ouzk/yW193r2dhPuEckJAxtF+OqSGW9DSD+RZPquMCnK6LLUppCKrw3eDl/auPqHLEwG1KqfemvbMqm1nXNSyAUikXKwRdcXh0X766Sl00N6dVZNVtM1Zv9MfPU4m7YIRV0X+/BgiCA2FI4y1IqPlcWZGF5YlYj2kPmtuqAmT3Thux9wcCVZ9lpTbOUJwKWn4VFPUUqW2Ny23AaNtwBIN61fnsdoDuXjq3QBzspz9L6h8do4j5UBs+LVnNUqPCjNnPo/zsPSdsi4R6I4lXSpGezhTNeOBelQDw2FYNypiKD/JY0jDgyV+6G6DhtgdL5EANApTdEG4PGVzniCsM6EZQ1T/a3a8q+T+wAjlEyCmoyPl0WxxPqBkLrkBysY1BB0HSzyCCEdB9TAvyBH9OqEMOKUCf5IAYA6R7WU8UCQ38UVpQB7qg4d/J6fGmuwqjvpGuys39qtiA24ulnorCAGmkMtLR4zSnxTQ5k8MDNGI1uSsiHQ101KSmCzXRwweB6b7wTMLdue55NaMyzoel3tzTCeIZO+aaIHZmGDpEezWHX/nt3IaRqJpnBjfQzazJVhY06ayyqbJykzXpqZCtePH2hJUkpNrBA1ZDPCl4znoXk/kknAxzPymY76ry8+ZMrRb9asYU0YBksG3/srEChonf+a+3tF6EsKQvaOsVrXoRNBwLIv05AVyGQNlgfwUQeAjOZ1muggbxENenaOl5qrotdFkUjH/6VRMN/m+ayMQ86RnjfuPm1/VtNLWSh4RMF1ZMIxX5mM8jG19EohVqCYEI1r8uCUG9EmrDkwzzSiR8xtLs0Tuzuvtl9ZxMZx4DbpMW1qEdPX1oR+qyG5fqX1Z5gv+Z7PKJHRl+G5yyyUIuzXlCus9mNksedu/za2Twexnx64+Z7Z5dX8pgW+01Ts1GXQSSS2/88oh7uANJyCAVOIbNPq68QotW3oFjuDozV/HCf3X+GkzYleM4anTZJhv4ty4kPJFHLXKDDJNQdGPH/ttEeADO8eqnKdV9eeOD7PpOFc0eALLLYwZ6Z7e77HUcDcQZVLhfWPqaXMsL582rOzVwJ5DFY1YaU22h82GH0uw5jfxLawe4r2oeaIVE2HcznHQGyJmjEfRZuVntJ6tfDVbPbIL/QI/FeyhRkndsYKVwvc+5xDdsyFW5V+sAw327a6I5SM6DijyCzgi9zIhWI934qrZ8vP6S5jXP7uy2YPZzbaaz94GYj+JoLAq8vHa+NzLoVmGDMJnlRmwOwRa6Z1YF2U/7So+YvHcIFlwZPz5rm8Q2BnAUG1VfN2h1mWAvgD82Qjd+eiLIMvkfv3nPhikWrJQ+AVUI/NxYaXexZ6JVnAy4nVlRiZTzBjh/lJtnYMHaWiJNNYVfzHW6qNwjr7mi7wz7O4FEQNGFdeEOojqVIZFcqET+xw0+wUFr8JLBxDrEe/OuBffuDXzWletBTXTsQInj+4tXzB2If6HSt8OAQkfneled9otVTxH/kTSM1fdlza6ffdx4ugB9qDPGGjacq0ShTvsxIq7rfkWjD6Rb94XRY/4R0+aT2tnst0Ixlau1CGrHRWBltfY2j2KaQgpQfM54USpmezn90L/7R+Dg7bY84z6ly+zvH30WMWi6E1WcJ1igY80xxakpU2fWGwRdoyE+IOYFhGnr6z24PELa03w9Xe81mbAhfXZmU+foX/LHBfWj96x4sEQN24QHC4g98gKE8fq0J1Nn5BqxkEaTpuhaHqH3X+1OGzqmDGT8MFcY+qf5bNWUya+ja+XRuM9EMvwsYcSrEtH7vfHBzC1ig+OqthvEyuX6hKNRkqQ7azLte8qp+6WCySI='));
+  } catch {
+    status.textContent = 'Incorrect username or password.';
+    submit.disabled = false;
+    form.elements.password.focus();
+    return;
+  }
+  document.open();
+  document.write(new TextDecoder().decode(page));
+  document.close();
+});
+</script>
 </body>
 </html>
