@@ -28,9 +28,12 @@
 <div class="actions">
 <button id="download-m3u" class="primary" disabled>Download M3U</button>
 <button id="download-m3u-no-mpd" disabled>Download M3U (No MPD)</button>
+<button id="copy-m3u-no-mpd" disabled>Copy M3U URL (No MPD)</button>
 <button id="download-json" disabled>Download JSON</button>
 </div>
 </div>
+<p id="copy-status" role="status"></p>
+<input id="copy-url" aria-label="Playlist URL" readonly hidden>
 </section>
 <div id="channels" class="channels"></div>
 <nav id="pagination" aria-label="Channel pages" hidden>

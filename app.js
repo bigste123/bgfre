@@ -70,6 +70,9 @@ async function loadSelection() {
   const token = ++activeLoad;
   const slug = el('playlist').value;
   selection = catalogue.sections.find(section => section.slug === slug);
+  el('copy-m3u-no-mpd').disabled = !(selection || catalogue).noMpdFile;
+  el('copy-status').textContent = '';
+  el('copy-url').hidden = true;
   const path = 'exports/' + (slug || 'kashurstb-all');
   setDownloads(false);
   entries = [];
@@ -133,6 +136,26 @@ function download(format, omitMpd = false) {
   link.remove();
   if (objectUrl) setTimeout(() => URL.revokeObjectURL(objectUrl), 30000);
 }
+el('copy-m3u-no-mpd').addEventListener('click', async () => {
+  const selected = selection || catalogue;
+  const path = selected.noMpdFile;
+  if (!path) return;
+  const url = new URL(path, document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    if ((selection || catalogue) !== selected) return;
+    el('copy-url').hidden = true;
+    el('copy-status').textContent = 'Copied No MPD URL for ' + (selection?.name || 'all playlists') + '.';
+  } catch {
+    if ((selection || catalogue) !== selected) return;
+    const field = el('copy-url');
+    field.value = url;
+    field.hidden = false;
+    field.focus();
+    field.select();
+    el('copy-status').textContent = 'Copy this URL into your IPTV app.';
+  }
+});
 el('download-m3u').addEventListener('click', () => download('m3u'));
 el('download-m3u-no-mpd').addEventListener('click', () => download('m3u', true));
 el('download-json').addEventListener('click', () => download('json'));

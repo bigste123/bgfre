@@ -1,0 +1,531 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="182" tvg-name="B4U Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/b4u_movies.png" group-title="Movies", B4U Movies
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="183" tvg-name="B4U Music" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Music.png" group-title="Music", B4U Music
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_music/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="440" tvg-name="9X Jalwa" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/9XJalwa.png" group-title="Music", 9X Jalwa
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/9XJalwa/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="441" tvg-name="9x Jhakaas" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/9xjhakaas.png" group-title="Marathi", 9x Jhakaas
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="587" tvg-name="9XM" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/9xm.png" group-title="Music", 9XM
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/9xm/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="732" tvg-name="9X Tashan" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/9xTashan.png" group-title="Punjabi", 9X Tashan
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/9xTashan/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="887" tvg-name="Vedant Ras Swar Shree" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/swarshreejio.png" group-title="Devotional", Vedant Ras Swar Shree
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/swarshreejio/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="951" tvg-name="Live Samachar Bharat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/livesamacharbharat.png" group-title="Punjabi", Live Samachar Bharat
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/livesamacharbharat/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="952" tvg-name="Garv Punjabi Gurbani" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/garvgurbani.png" group-title="Punjabi", Garv Punjabi Gurbani
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/garvgurbani/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3543" tvg-name="Eros Universe Bollywood Cinema" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blywcm.png" group-title="Movies", Eros Universe Bollywood Cinema
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://eros-blywdcnm.cdn.runn.tv/eros/stream/blywcm/playlist.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="3544" tvg-name="Eros Universe Entertainment" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ersent.png" group-title="Movies", Eros Universe Entertainment
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://eros-entrtnmnt.cdn.runn.tv/eros/stream/ersent/playlist.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="001" tvg-name="Dangal" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/Dangalv2.png" group-title="Entertainment", Dangal
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="002" tvg-name="Dangal 2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Dangal_2.png" group-title="Entertainment", Dangal 2
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1002" tvg-name="Epic Music" tvg-logo="https://www.epiccompany.com/assets/img/EPIC_MUSIC.png" group-title="Music", Epic Music
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1224" tvg-name="Nimbark TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/nimbarktv.png" group-title="Devotional", Nimbark TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/nimbarktv/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1246" tvg-name="Headlines Tripura" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Headlines_Tripura.png" group-title="News", Headlines Tripura
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1295" tvg-name="B4U Kadak" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Kadak.png" group-title="Movies", B4U Kadak
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1454" tvg-name="Shiksha TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/shikshatvhd.png" group-title="Gujarati", Shiksha TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1495" tvg-name="CNBC TV18." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNBC_TV18_NW18.png" group-title="News", CNBC TV18.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1496" tvg-name="CNBC Awaaz." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNBC_Awaaz_NW18.png" group-title="News", CNBC Awaaz.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1497" tvg-name="CNBC Bazaar." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNBC_Bajar_NW18.png" group-title="Business News", CNBC Bazaar.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1498" tvg-name="CNN News18." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNN_News18_NW18.png" group-title="News", CNN News18.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1499" tvg-name="News18 India" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_India_NW18.png" group-title="News", News18 India
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1500" tvg-name="News18 Urdu." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Urdu_NW18.png" group-title="Urdu", News18 Urdu.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Urdu_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1501" tvg-name="News18 Punjab Haryana HP." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Punjab_Haryana_HP_NW18.png" group-title="Punjabi", News18 Punjab Haryana HP.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1502" tvg-name="News18 MP Chhattisgarh." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_MP_Chhattisgarh_NW18.png" group-title="News", News18 MP Chhattisgarh.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1503" tvg-name="News18 UP Uttarakhand." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_UP_Uttarakhand_NW18.png" group-title="News", News18 UP Uttarakhand.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1504" tvg-name="News18 Bihar Jharkhand." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Bihar_Jharkhand_NW18.png" group-title="News", News18 Bihar Jharkhand.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1505" tvg-name="News18 Rajasthan." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Rajasthan_NW18.png" group-title="News", News18 Rajasthan.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1506" tvg-name="News18 Lokmat." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Lokmat_NW18.png" group-title="News", News18 Lokmat.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1507" tvg-name="News18 Bangla." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Bangla_NW18.png" group-title="Bengali", News18 Bangla.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1508" tvg-name="News18 Gujarati." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Gujarati_NW18.png" group-title="Gujarati", News18 Gujarati.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1509" tvg-name="News18 Kannada." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Kannada_NW18.png" group-title="Kannada", News18 Kannada.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1510" tvg-name="News18 Odia." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Odia_NW18.png" group-title="Odia", News18 Odia.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1511" tvg-name="News18 Tamil Nadu." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Tamil_Nadu_NW18.png" group-title="Tamil", News18 Tamil Nadu.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1512" tvg-name="News18 Kerala." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Kerala_NW18.png" group-title="News", News18 Kerala.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1513" tvg-name="News18 Assam North East." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Assam_North_East_NW18.png" group-title="News", News18 Assam North East.
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1553" tvg-name="AB Star News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/abstarnews.png" group-title="News", AB Star News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/abstarnews/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1554" tvg-name="Sanatan TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/sanatan.png" group-title="Devotional", Sanatan TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/sanatan/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="8001" tvg-name="Goldmines Bollywood" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b8/Goldmines_Bollywood.jpg" group-title="Movies", Goldmines Bollywood
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="1005" tvg-name="Goldmines" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/68/Goldmines.jpg" group-title="Movies", Goldmines
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
+#EXTINF:-1 tvg-id="87457" tvg-name="Goldmines Movies" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eUYjC3U5L6Cn2gQ9n8nlQ0832K_8MN4blpQLmEXCng&s=10" group-title="Movies", Goldmines Movies
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
+#EXTINF:-1 tvg-id="0150" tvg-name="Goldmines 2" tvg-logo="https://i.postimg.cc/tTJMDJ95/Goldmines2.png" group-title="Movies", Goldmines 2
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="0254" tvg-name="Goldmines Action" tvg-logo="https://yt3.googleusercontent.com/_X6U6bMLF-pTu5wBMFwsSI6aubGrXk2B0kUKdGiLIMqFLyDIne4Ot4ro76BS1S8fX3pWcCwS=s900-c-k-c0x00ffffff-no-rj" group-title="Movies", Goldmines Action
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="1699" tvg-name="ANN News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/annnewssrt.png" group-title="Urdu", ANN News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/annnews/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1725" tvg-name="24Hrs TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/24hourstv.png" group-title="Bengali", 24Hrs TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/24hourstv/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1856" tvg-name="Prathamkhabar24x7" tvg-logo="https://img.media.jio.com/imagespublic/33/6/301472_1687780356503_p_medium.jpg" group-title="Movies", Prathamkhabar24x7
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1793114428~exp=1793136028~acl=/bpk-tv/prathamkhabar24x7/HLSPartner/*~hmac=58867f551b9ba6623d6240292c780ae35d7de0f7d7f730417f42fe48f42ef06f"}
+https://jiotvpllive.cdn.jio.com/bpk-tv/prathamkhabar24x7/HLSPartner/index.m3u8?__hdnea__=st=1793114428~exp=1793136028~acl=/bpk-tv/prathamkhabar24x7/HLSPartner/*~hmac=58867f551b9ba6623d6240292c780ae35d7de0f7d7f730417f42fe48f42ef06f
+#EXTINF:-1 tvg-id="1901" tvg-name="Adhyatma TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/adhyatmatv.png" group-title="Devotional", Adhyatma TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/adhyatmatv/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="1972" tvg-name="Top News Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/topnewsmarathi.png" group-title="Marathi", Top News Marathi
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/topnewsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="0-9-zeecafehd" tvg-name="Unite8 Sports 1 HD" tvg-logo="https://i.postimg.cc/FH40r1LZ/unite8-1HD.png" group-title="LIVE SPORTS | STREAMX", Unite8 Sports 1 HD
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Unite8_Sports_1HD/index/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="0-9-channel_2105335046" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://i.postimg.cc/htng2RH2/Unite8-2HD.png" group-title="LIVE SPORTS | STREAMX", Unite8 Sports 2 HD
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Unite8_Sports_2HD/index/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1003" tvg-name="Unite8 Sports 1 HD | TATA PLAY" tvg-logo="https://i.postimg.cc/FKh4DWFG/unite8-1.jpg" group-title="LIVE SPORTS | STREAMX", Unite8 Sports 1 HD | TATA PLAY
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+http://103.155.18.186:8000/play/a125/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="1011" tvg-name="Unite8 Sports 2 HD | TATA PLAY" tvg-logo="https://i.postimg.cc/qRX6WZ2w/unite8-2.jpg" group-title="LIVE SPORTS | STREAMX", Unite8 Sports 2 HD | TATA PLAY
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+http://103.155.18.186:8000/play/a126/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="2005" tvg-name="IN 24 News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/in24news.png" group-title="News", IN 24 News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/in24news/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="2019" tvg-name="Global Punjab" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Global_Punjab.png" group-title="Punjabi", Global Punjab
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="2027" tvg-name="Raatdin Bangla" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/raatdinbangla.png" group-title="Bengali", Raatdin Bangla
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/raatdinbangla/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="2077" tvg-name="Gangaur" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gangaur.png" group-title="Entertainment", Gangaur
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Gangaur/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="2124" tvg-name="History HD NW18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/f89bad9075c009869645a1af78c33978.png" group-title="News", History HD NW18
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/History_HD_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="2125" tvg-name="CNBC Tv18 Prime HD NW18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/4c13af708af7e254f6177533c4307e22.png" group-title="Business News", CNBC Tv18 Prime HD NW18
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="2258" tvg-name="Animax" tvg-logo="https://img.media.jio.com/imagespublic/57/24/301325_1674217631954_p_medium.jpg" group-title="Entertainment", Animax
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+https://jiotvpllive.cdn.jio.com/bpk-tv/Animax/HLSPartner/index.m3u8
+#EXTINF:-1 tvg-id="2754" tvg-name="Sikh Ratnavali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sikh_Ratnavali.png" group-title="Punjabi", Sikh Ratnavali
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/SikhRatnavali/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="2857" tvg-name="History TV18 Hindi NW18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/f89bad9075c009869645a1af78c33978.png" group-title="News", History TV18 Hindi NW18
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="2919" tvg-name="Firstpost NW18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/cec7c595ec583cbfe542750c562b58c7.jpg" group-title="Unknown", Firstpost NW18
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/Firstpost_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="3029" tvg-name="Bollywood Masala" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/bollywoodmasala.png" group-title="Entertainment", Bollywood Masala
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/bollywoodmasala/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3053" tvg-name="TNP News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/tnpnews.png" group-title="News", TNP News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/tnpnews/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3074" tvg-name="Shemaroo Filmy Gaane" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/smrfgn.png" group-title="Music", Shemaroo Filmy Gaane
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3075" tvg-name="Shemaroo Bollywood" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/smrbol.png" group-title="Movies", Shemaroo Bollywood
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3090" tvg-name="KBC News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/kbcnews.png" group-title="News", KBC News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/kbcnews/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3106" tvg-name="News18 JKLH NW18" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c6/News18_Jammu_Kashmir_Ladakh_Himachal.jpg" group-title="News", News18 JKLH NW18
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_JKLH_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="3107" tvg-name="Bhakthi Siri" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/bhakhtisiri.png" group-title="Unknown", Bhakthi Siri
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3179" tvg-name="News Marathi 24x7" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/newsmarathi.png" group-title="Marathi", News Marathi 24x7
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/newsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3201" tvg-name="Sana TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/sanatv.png" group-title="Unknown", Sana TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/sanatv/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3233" tvg-name="News18 International NW18" tvg-logo="https://images.seeklogo.com/logo-png/42/2/news18-logo-png_seeklogo-429518.png" group-title="English", News18 International NW18
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/News18_International_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="3253" tvg-name="The Unmute" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/unmute.png" group-title="Unknown", The Unmute
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/unmute/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3259" tvg-name="Pocket Films" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/p_pktflm.png" group-title="Unknown", Pocket Films
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3282" tvg-name="Mahua Khabar" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/mahuakhabar.png" group-title="News", Mahua Khabar
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/mahuakhabar/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3285" tvg-name="Stingray Naturescape" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/naturescape-a003s-dhaka.png" group-title="English", Stingray Naturescape
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/naturescape-a003s-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3286" tvg-name="ZenLIFE by Stingray" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/zenlife-zen001-seoul.png" group-title="Unknown", ZenLIFE by Stingray
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/zenlife-zen001-seoul/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3287" tvg-name="Holidaycapes by Stingray" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/holidayscapes.png" group-title="Unknown", Holidaycapes by Stingray
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/holidayscapes/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3288" tvg-name="Movie Music by Stingray" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/cmusic-cme004-dhaka.png" group-title="Unknown", Movie Music by Stingray
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/cmusic-cme004-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3289" tvg-name="Qello Concerts by Stingray" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/qello-qello001-dhaka.png" group-title="Unknown", Qello Concerts by Stingray
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/qello-qello001-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3290" tvg-name="Stingray Djazz" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/djazz-djaads-dhaka.png" group-title="Unknown", Stingray Djazz
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/djazz-djaads-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3302" tvg-name="T SAT Nipuna" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/tsatnipuna.png" group-title="Unknown", T SAT Nipuna
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/tsatnipuna/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3304" tvg-name="T SAT Vidya" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/tsatvidya.png" group-title="Unknown", T SAT Vidya
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/tsatvidya/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3317" tvg-name="Zillar Barta" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="Bengali", Zillar Barta
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/zillarbarta/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3319" tvg-name="ZB Music" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/zbmusic.png" group-title="Bengali", ZB Music
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/zbmusic/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3320" tvg-name="ZB Bhakti" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/zbbhakti.png" group-title="Bengali", ZB Bhakti
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/zbbhakti/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3321" tvg-name="ZB Cartoon" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/zbcatun.png" group-title="Bengali", ZB Cartoon
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3322" tvg-name="ZB Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZBCINEMA.png" group-title="Bengali", ZB Cinema
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3323" tvg-name="Stingray The Spa" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-122ads-montreal.png" group-title="Unknown", Stingray The Spa
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-122ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3324" tvg-name="Stingray Todays K-Pop" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-317ads-montreal.png" group-title="Unknown", Stingray Todays K-Pop
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-317ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3325" tvg-name="Stingray Easy Listening" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-137ads-montreal.png" group-title="Unknown", Stingray Easy Listening
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-137ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3327" tvg-name="Stingray 2000s" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-232ads-montreal.png" group-title="Unknown", Stingray 2000s
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-232ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3328" tvg-name="Aagaaz Times" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/aagaaztimes.png" group-title="Unknown", Aagaaz Times
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/aagaaztimes/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3329" tvg-name="Mirror Media" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Mirror_Media.png" group-title="Unknown", Mirror Media
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/mirrormedia/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3331" tvg-name="STV Bangla" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/sailendar.png" group-title="Bengali", STV Bangla
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/sailendar/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3336" tvg-name="NH BollyFlix" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/blyflx.png" group-title="Movies", NH BollyFlix
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/blyflx/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3338" tvg-name="NH BollyGold" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/blygld.png" group-title="Unknown", NH BollyGold
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3343" tvg-name="NH BollyRaga" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/blyrag.png" group-title="Unknown", NH BollyRaga
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/blyrag/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3345" tvg-name="Superfine Films" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/p_supjio.png" group-title="Unknown", Superfine Films
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/p_supjio/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3346" tvg-name="Yahoo Finance" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Yahoo_Finance.png" group-title="Unknown", Yahoo Finance
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Yahoo_Finance/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3352" tvg-name="Janataa TV Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/janataanews.png" group-title="Kannada", Janataa TV Kannada
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/janataanews/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3356" tvg-name="Rock TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/suriyantvtamil.png" group-title="Unknown", Rock TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/suriyantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3357" tvg-name="Dharsan TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/dharshantvtamil.png" group-title="Unknown", Dharsan TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/dharshantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3358" tvg-name="Bhagyam TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/aanadhamtvtamil.png" group-title="Unknown", Bhagyam TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/aanadhamtvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3359" tvg-name="Sana Plus" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/sanaplus.png" group-title="Unknown", Sana Plus
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/sanaplus/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3360" tvg-name="Subin TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/subintvtamil.png" group-title="Unknown", Subin TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/subintvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3386" tvg-name="P18 News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/p18news.png" group-title="News", P18 News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/p18news/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3389" tvg-name="INWILD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Inwild.png" group-title="Infotainment", INWILD
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Inwild/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3392" tvg-name="INTRAVEL" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Intravel.png" group-title="Lifestyle", INTRAVEL
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Intravel/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3393" tvg-name="NTC TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ntvtamil.png" group-title="Unknown", NTC TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ntvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3394" tvg-name="Suriya TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/suryatvtamil.png" group-title="Unknown", Suriya TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/suryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3395" tvg-name="Aaryaa TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/aryatvtamil.png" group-title="Unknown", Aaryaa TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/aryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3396" tvg-name="Ultimate TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/utvtamil.png" group-title="Unknown", Ultimate TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/utvtamil/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3401" tvg-name="Swastik Stories" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Swastik_Stories.png" group-title="Unknown", Swastik Stories
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Swastik_Stories/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3406" tvg-name="Metro TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/metrotv.png" group-title="Unknown", Metro TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/metrotv/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3409" tvg-name="Roja TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/rojatv.png" group-title="Unknown", Roja TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/rojatv/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3417" tvg-name="Roja Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/rojamovies.png" group-title="Unknown", Roja Movies
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/rojamovies/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3438" tvg-name="Nation News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/nationnews.png" group-title="News", Nation News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/nationnews/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3440" tvg-name="TOI Global" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/npnhm84gz9.png" group-title="Unknown", TOI Global
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/npnhm84gz9/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3443" tvg-name="Raatdin Tripura" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/raatdintripura.png" group-title="Unknown", Raatdin Tripura
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/raatdintripura/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3459" tvg-name="Swastik TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/swastiktv.png" group-title="Unknown", Swastik TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/swastiktv/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3467" tvg-name="Green Gold TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/greengold.png" group-title="Kids", Green Gold TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/greengold/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3469" tvg-name="NSC9 News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/nsc9.png" group-title="Unknown", NSC9 News
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/nsc9/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3478" tvg-name="Stingray Classic Rock" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-101ads-montreal.png" group-title="Unknown", Stingray Classic Rock
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-101ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3479" tvg-name="Stingray Greatest Hits" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-155ads-montreal.png" group-title="Unknown", Stingray Greatest Hits
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-155ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3481" tvg-name="Stingray Cozy Cafe" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/cozycafe-400ads_cafe001-tokyo.png" group-title="Unknown", Stingray Cozy Cafe
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/cozycafe-400ads_cafe001-tokyo/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3483" tvg-name="Amar Ujala" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/amarujala.png" group-title="Unknown", Amar Ujala
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/amarujala/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3492" tvg-name="AlrightTV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/alrght.png" group-title="Unknown", AlrightTV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/alrght/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3494" tvg-name="Kadak NW18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/9532d6950be2155f1359d643a855dd05.png" group-title="News", Kadak NW18
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809"}
+https://nw18live.cdn.jio.com/bpk-tv/Kadak_NW18_MOB/output01/index.m3u8?__hdnea__=st=1786524310~exp=1786545910~acl=/*~hmac=e6b74e2af0ebc0ed9ff080a37b3a2f4846eda97325b621332f98e73bef516809
+#EXTINF:-1 tvg-id="3504" tvg-name="R Maxx Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/rmaxx.png" group-title="Unknown", R Maxx Kannada
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/rmaxx/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3518" tvg-name="Cine Jomjomat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Cine_Jomjomat.png" group-title="Bengali", Cine Jomjomat
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Cine_Jomjomat/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3524" tvg-name="Journy" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/amg02159c11.png" group-title="Unknown", Journy
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
+#EXTINF:-1 tvg-id="3529" tvg-name="4 SiDES TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/4sites.png" group-title="Unknown", 4 SiDES TV
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8?__hdnea__=st=1796453625~exp=1796540025~acl=/*~hmac=b6a8320e757ce73ec725c96c6431ec550748d00ff271cfb7a1ef5b884314bd6c
